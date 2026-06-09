@@ -1,0 +1,11 @@
+{
+	"name": "Classic Light/Dark",
+	"author": "The Roundcube Dev Team",
+	"license": "Creative Commons Attribution-ShareAlike",
+	"license-url": "http://creativecommons.org/licenses/by-sa/3.0/",
+	"localization": true,
+	"config": {
+		"dark_mode_support": true,
+		"supported_layouts": ["widescreen", "desktop", "list"]
+	}
+}

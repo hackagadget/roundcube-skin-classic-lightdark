@@ -1,0 +1,35 @@
+<link rel="index" href="$__comm_path" />
+<roundcube:object name="meta" />
+<roundcube:object name="links" />
+<meta name="rc-color-mode" content="<roundcube:var name="config:color_mode" />" />
+<script type="text/javascript">
+try {
+  (function(mode) {
+    mode = mode || 'auto';
+    var update = function(e) {
+      var dark = mode == 'dark' || (mode == 'auto' && e.matches);
+      document.documentElement.className = document.documentElement.className.replace(/\s*(light|dark)-mode/g, '');
+      document.documentElement.className += dark ? ' dark-mode' : ' light-mode';
+    };
+    var media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : {matches: false};
+
+    update(media);
+
+    if (mode == 'auto' && media.addEventListener) {
+      media.addEventListener('change', update);
+    } else if (mode == 'auto' && media.addListener) {
+      media.addListener(update);
+    }
+  })({'light':'light','dark':'dark','auto':'auto'}[
+    (document.querySelector('meta[name="rc-color-mode"]') || {}).content
+  ] || 'auto');
+} catch (e) { }
+</script>
+<link rel="stylesheet" type="text/css" href="/common.css" />
+<roundcube:if condition="in_array(env:task, array('mail', 'addressbook', 'settings'))" />
+<link rel="stylesheet" type="text/css" href="/<roundcube:var name="env:task" />.css" />
+<roundcube:endif />
+<link rel="stylesheet" type="text/css" href="/dark.css" />
+<roundcube:if condition="browser:safari" />
+<link rel="stylesheet" type="text/css" href="/safari.css" />
+<roundcube:endif />

@@ -1,0 +1,22 @@
+{
+    "name": "hackagadget/roundcube-skin-classic-lightdark",
+    "type": "roundcube-skin",
+    "description": "Roundcube Classic skin with light, dark, and auto color mode support.",
+    "license": "CC-BY-SA-3.0",
+    "authors": [
+        {
+            "name": "Stephen J. Kiernan",
+            "role": "Fork maintainer"
+        },
+        {
+            "name": "The Roundcube Dev Team",
+            "role": "Original Classic skin"
+        }
+    ],
+    "require": {
+        "roundcube/plugin-installer": ">=0.1.3"
+    },
+    "extra": {
+        "installer-name": "classic_lightdark"
+    }
+}

@@ -1,0 +1,257 @@
+/***** Classic Light/Dark skin overrides *****/
+
+html.dark-mode,
+html.dark-mode body {
+  color: #e6e8ea;
+  background-color: #111417;
+}
+
+html.dark-mode body.iframe {
+  background-color: #171b20;
+}
+
+html.dark-mode a,
+html.dark-mode a:active,
+html.dark-mode a:visited,
+html.dark-mode a.button,
+html.dark-mode a.button:visited,
+html.dark-mode a.tab,
+html.dark-mode a.tab:visited,
+html.dark-mode a.axislist {
+  color: #e6e8ea;
+}
+
+html.dark-mode a.disabled {
+  color: #7f8790;
+}
+
+html.dark-mode input[type="text"],
+html.dark-mode input[type="button"],
+html.dark-mode input[type="password"],
+html.dark-mode input[type="email"],
+html.dark-mode input[type="number"],
+html.dark-mode select,
+html.dark-mode button,
+html.dark-mode textarea {
+  color: #f3f4f5;
+  background-color: #20262d;
+  border-color: #59636f;
+}
+
+html.dark-mode input.placeholder,
+html.dark-mode textarea.placeholder,
+html.dark-mode input:-moz-placeholder,
+html.dark-mode textarea:-moz-placeholder {
+  color: #9aa3ad;
+}
+
+html.dark-mode hr {
+  background-color: #69727d;
+}
+
+html.dark-mode #taskbar,
+html.dark-mode #header,
+html.dark-mode .boxtitle,
+html.dark-mode .boxfooter,
+html.dark-mode .uibox .boxtitle,
+html.dark-mode .uibox .boxfooter,
+html.dark-mode .records-table thead td,
+html.dark-mode .records-table thead th,
+html.dark-mode .listing thead td,
+html.dark-mode .listing thead th {
+  color: #f1f3f4;
+  background-color: #27313a;
+  border-color: #4e5964;
+}
+
+html.dark-mode .boxcontent,
+html.dark-mode .boxlistcontent,
+html.dark-mode .uibox .boxcontent,
+html.dark-mode .uibox .boxlistcontent,
+html.dark-mode #mainscreen,
+html.dark-mode #mailrightcontent,
+html.dark-mode #prefs-details,
+html.dark-mode #contacts-box,
+html.dark-mode #messagebody,
+html.dark-mode #messagecontent,
+html.dark-mode #composebody,
+html.dark-mode #composeheaders,
+html.dark-mode #mailboxlist-container,
+html.dark-mode #messagelistcontainer {
+  color: #e6e8ea;
+  background-color: #171b20;
+  border-color: #4e5964;
+}
+
+html.dark-mode .records-table tr,
+html.dark-mode .listing tr,
+html.dark-mode table.records-table tbody tr td,
+html.dark-mode table.listing tbody tr td {
+  color: #e6e8ea;
+  background-color: #171b20;
+  border-color: #333b44;
+}
+
+html.dark-mode .records-table tr.even td,
+html.dark-mode .listing tr.even td,
+html.dark-mode table.records-table tbody tr.even td,
+html.dark-mode table.listing tbody tr.even td {
+  background-color: #1d2228;
+}
+
+html.dark-mode .records-table tr.selected td,
+html.dark-mode .listing tr.selected td,
+html.dark-mode .records-table tr.focused td,
+html.dark-mode .listing tr.focused td {
+  color: #fff;
+  background-color: #2d5f8a;
+}
+
+html.dark-mode .records-table tr.deleted td,
+html.dark-mode .listing tr.deleted td {
+  color: #8f98a3;
+}
+
+html.dark-mode .treelist li,
+html.dark-mode .boxlistcontent li {
+  color: #e6e8ea;
+}
+
+html.dark-mode .treelist li.selected,
+html.dark-mode .boxlistcontent li.selected,
+html.dark-mode .tablink-selected,
+html.dark-mode .tablink-selected a {
+  color: #fff;
+  background-color: #2d5f8a;
+}
+
+html.dark-mode .tabsbar,
+html.dark-mode .tabsbar .tablink,
+html.dark-mode #settings-sections,
+html.dark-mode #settings-right,
+html.dark-mode #addresslist,
+html.dark-mode #contacts-table,
+html.dark-mode #directorylist {
+  background-color: #171b20;
+  border-color: #4e5964;
+}
+
+html.dark-mode #messageheader,
+html.dark-mode .headers-table,
+html.dark-mode .propform,
+html.dark-mode .propform td,
+html.dark-mode .propform th {
+  color: #e6e8ea;
+  background-color: #171b20;
+  border-color: #4e5964;
+}
+
+html.dark-mode #message-objects div,
+html.dark-mode #attachment-list,
+html.dark-mode #compose-attachments {
+  color: #e6e8ea;
+  background-color: #20262d;
+  border-color: #4e5964;
+}
+
+html.dark-mode .button,
+html.dark-mode input.button,
+html.dark-mode input.mainaction,
+html.dark-mode .mainaction {
+  color: #f3f4f5;
+  background-color: #2b333d;
+  border-color: #687380;
+}
+
+html.dark-mode .button:hover,
+html.dark-mode input.button:hover,
+html.dark-mode input.mainaction:hover {
+  background-color: #37424e;
+}
+
+html.dark-mode #message,
+html.dark-mode .message {
+  color: #f3f4f5;
+  background-color: #263544;
+  border-color: #4f7597;
+}
+
+html.dark-mode .warning,
+html.dark-mode .boxwarning {
+  color: #ffe9a6;
+  background-color: #443718;
+  border-color: #7d662d;
+}
+
+html.dark-mode .error,
+html.dark-mode .boxerror {
+  color: #ffd1d1;
+  background-color: #482427;
+  border-color: #8b484e;
+}
+
+html.dark-mode img {
+  color-scheme: dark;
+}
+
+html.dark-mode #logo {
+  filter: brightness(1.15) contrast(0.95);
+}
+
+.watermark-frame {
+  background-color: #F2F2F2;
+}
+
+html.dark-mode .watermark-frame {
+  background-color: #171b20;
+}
+
+html.dark-mode .darkbg {
+  background-color: #171b20 !important;
+}
+
+html.dark-mode #prefs-frame,
+html.dark-mode #folder-frame,
+html.dark-mode #identity-frame,
+html.dark-mode #response-frame,
+html.dark-mode #contact-frame {
+  background-color: #171b20;
+}
+
+html.dark-mode #compose-attachments ul {
+  background-color: #20262d;
+}
+
+html.dark-mode #messageframe {
+  background-color: #171b20;
+  border-color: #4e5964;
+}
+
+html.dark-mode #mailboxlist {
+  background-color: #171b20;
+}
+
+html.dark-mode #messagebody table.headers-table {
+  color: #e6e8ea;
+  background-color: #171b20;
+  border-color: #4e5964;
+}
+
+html.dark-mode #full-headers {
+  color: #b8c0c8;
+  background-color: #20262d;
+  border-color: #4e5964;
+}
+
+html.dark-mode table.headers-table tr td.header-title {
+  color: #b8c0c8;
+}
+
+html.dark-mode table.headers-table tr td {
+  border-bottom-color: #333b44;
+}
+
+html.dark-mode #compose-contacts {
+  background-color: #171b20;
+  border-color: #4e5964;
+}
